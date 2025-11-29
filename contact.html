@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!--https://fonts.google.com/selection/embed-->
+    
+</head>
+
+<body>
+<header class="site-init">
+    <h1><STRONG>A Player's Pathway: Youth Soccer to the Pros</STRONG></h1>
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resource.html">Resources</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Information</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option value="general">General question</option>
+                    <option value="coaching">Coaching inquiry</option>
+                    <option value="partnership">Partnership</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                <fieldset class="optional">
+                    <legend>Preferences</legend>
+                    <label><input type="checkbox" name="subscribe" value="yes"> Subscribe to updates</label>
+                    <label><input type="radio" name="contact_method" value="email" checked> Email</label>
+                    <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+                </fieldset>
+
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
